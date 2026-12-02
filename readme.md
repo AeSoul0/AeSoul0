@@ -28,12 +28,13 @@ Real-time software for systems that cannot be debugged in the field: satellite o
 
 ## Focus
 
-| Domain | Stack & standards |
+| Domain | Technologies |
 |---|---|
-| On-board software V&V | ECSS, PUS, hardware-in-the-loop, CI-gated verification|
-| Real-time embedded | C, C++17, FreeRTOS, RP2350, STM32, serial protocols, sensor drivers |
-| Backend & infrastructure | Python, FastAPI, TypeScript, PostgreSQL, Redis, Docker, GitHub Actions, CMake |
-| LLM systems | Pydantic AI, agent orchestration, RAG, local inference (Ollama) |
+| **Core** | Python, C/C++ |
+| **Space — embedded & avionics** | ECSS, PUS, V&V, hardware-in-the-loop, Catch2 · C, C++17, FreeRTOS, STM32, RP2350 · ADC/GNSS acquisition, serial protocols, Kalman filter integration |
+| **AI** | Pydantic AI, LLM agent orchestration, RAG, local inference (Ollama), pgvector |
+| **Web** | Python, FastAPI, TypeScript, Next.js, Astro, PostgreSQL, Redis, MongoDB |
+| **Tooling** | Git, CMake, Linux, Docker, GitHub Actions, CI/CD |
 
 ## Selected projects
 

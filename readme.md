@@ -10,7 +10,7 @@
 
 ### Samuele Arabia · ÆSoul
 
-**Embedded & flight software engineer for space systems**
+***Embedded & Avionics SW Engineer · V&V @ ALTEN (ECSS/PUS) · Sapienza Rocket Team avionics***
 
 [Portfolio](https://aesoul0.com) · [LinkedIn](https://www.linkedin.com/in/samuele-arabia-3aa255302/) · [CV](https://aesoul0.com/CV.pdf)
 

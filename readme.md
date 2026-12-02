@@ -31,9 +31,9 @@ Real-time software for systems that cannot be debugged in the field: satellite o
 | Domain | Technologies |
 |---|---|
 | **Core** | Python, C/C++ |
-| **Space — embedded & avionics** | ECSS, PUS, V&V, hardware-in-the-loop, Catch2 · C, C++17, FreeRTOS, STM32, RP2350 · ADC/GNSS acquisition, serial protocols, Kalman filter integration |
+| **Space — embedded & avionics** | ECSS, PUS, hardware-in-the-loop, Catch2 · C, C++, FreeRTOS, STM32, RP2350 · ADC/GNSS acquisition, serial protocols|
 | **AI** | Pydantic AI, LLM agent orchestration, RAG, local inference (Ollama), pgvector |
-| **Web** | Python, FastAPI, TypeScript, Next.js, Astro, PostgreSQL, Redis, MongoDB |
+| **Web** | Fastify, FastAPI, TypeScript, Next.js, Astro, PostgreSQL, Redis, MongoDB |
 | **Tooling** | Git, CMake, Linux, Docker, GitHub Actions, CI/CD |
 
 ## Selected projects

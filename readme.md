@@ -55,7 +55,6 @@ More at [aesoul0.com](https://aesoul0.com).
 ## Where I'm heading
 
 - **From verifying to designing on-board software** — flight software design for space systems, ECSS end to end.
-- **From filters to flight code** — implementing state estimation (Kalman) on real avionics hardware.
 - **Systems engineering for space missions** — requirements, verification planning, mission lifecycle.
 - **ML on sensor and telemetry data** — where my embedded and agent work converge.
 

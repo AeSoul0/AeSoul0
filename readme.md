@@ -30,7 +30,7 @@ Real-time software for systems that cannot be debugged in the field: satellite o
 
 | Domain | Stack & standards |
 |---|---|
-| On-board software V&V | ECSS, PUS, hardware-in-the-loop, CI-gated verification, Catch2 |
+| On-board software V&V | ECSS, PUS, hardware-in-the-loop, CI-gated verification|
 | Real-time embedded | C, C++17, FreeRTOS, RP2350, STM32, serial protocols, sensor drivers |
 | Backend & infrastructure | Python, FastAPI, TypeScript, PostgreSQL, Redis, Docker, GitHub Actions, CMake |
 | LLM systems | Pydantic AI, agent orchestration, RAG, local inference (Ollama) |
